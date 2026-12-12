@@ -1,0 +1,8 @@
+torch==2.15.0
+torchvision==0.29.2; sys_platform != "win32"
+torchvision==0.29.1; sys_platform == "win32"
+ultralytics==8.4.233
+numpy==2.5.5
+huggingface-hub==0.36.2
+transformers==4.57.6
+safetensors==0.8.0

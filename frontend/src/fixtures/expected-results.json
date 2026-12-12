@@ -1,0 +1,30 @@
+[
+  {
+    "claim_id": "CLM-SYN-001",
+    "coverage_decision": "covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": ["C-01", "C-05"]
+  },
+  {
+    "claim_id": "CLM-SYN-002",
+    "coverage_decision": "undetermined",
+    "route": "human_review",
+    "fraud_risk": "unknown",
+    "required_citations": ["C-03"]
+  },
+  {
+    "claim_id": "CLM-SYN-003",
+    "coverage_decision": "undetermined",
+    "route": "fraud_review",
+    "fraud_risk": "high",
+    "required_citations": ["C-01", "C-04"]
+  },
+  {
+    "claim_id": "CLM-SYN-004",
+    "coverage_decision": "not_covered",
+    "route": "automatic",
+    "fraud_risk": "low",
+    "required_citations": ["C-02"]
+  }
+]

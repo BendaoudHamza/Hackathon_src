@@ -1,0 +1,104 @@
+{
+  "total_cases": 4,
+  "successful_cases": 4,
+  "decision_accuracy": 0.5,
+  "routing_accuracy": 0.5,
+  "risk_accuracy": 0.5,
+  "citation_reference_validity": 1.0,
+  "mean_latency_seconds": 0.212,
+  "p95_latency_seconds": 0.839,
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "expected_decision": "covered",
+      "actual_decision": "undetermined",
+      "expected_route": "automatic",
+      "actual_route": "human_review",
+      "expected_risk": "low",
+      "actual_risk": "unknown",
+      "fraud_score": null,
+      "decision_match": false,
+      "route_match": false,
+      "risk_match": false,
+      "citation_count": 13,
+      "valid_citation_count": 13,
+      "required_clauses_present": true,
+      "processing_seconds": 0.839,
+      "issues": [
+        {
+          "code": "unsupported_vehicle_image",
+          "attachment_id": "b60e995f-0844-4a5e-a277-eaa50c8481ac"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "expected_decision": "undetermined",
+      "actual_decision": "undetermined",
+      "expected_route": "human_review",
+      "actual_route": "human_review",
+      "expected_risk": "unknown",
+      "actual_risk": "unknown",
+      "fraud_score": null,
+      "decision_match": true,
+      "route_match": true,
+      "risk_match": true,
+      "citation_count": 11,
+      "valid_citation_count": 11,
+      "required_clauses_present": true,
+      "processing_seconds": 0.003,
+      "issues": [
+        {
+          "code": "repair_estimate_missing",
+          "attachment_id": null,
+          "detail": null
+        },
+        {
+          "code": "unsupported_vehicle_image",
+          "attachment_id": "a9541006-a516-49cb-974f-c8003f40eba6"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "expected_decision": "undetermined",
+      "actual_decision": "undetermined",
+      "expected_route": "fraud_review",
+      "actual_route": "fraud_review",
+      "expected_risk": "high",
+      "actual_risk": "high",
+      "fraud_score": 1.0,
+      "decision_match": true,
+      "route_match": true,
+      "risk_match": true,
+      "citation_count": 13,
+      "valid_citation_count": 13,
+      "required_clauses_present": true,
+      "processing_seconds": 0.004,
+      "issues": [
+        {
+          "code": "unsupported_vehicle_image",
+          "attachment_id": "0b160d43-e8d8-4796-92e1-17d46663690b"
+        }
+      ]
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "expected_decision": "not_covered",
+      "actual_decision": "undetermined",
+      "expected_route": "automatic",
+      "actual_route": "fraud_review",
+      "expected_risk": "low",
+      "actual_risk": "high",
+      "fraud_score": 1.0,
+      "decision_match": false,
+      "route_match": false,
+      "risk_match": false,
+      "citation_count": 13,
+      "valid_citation_count": 13,
+      "required_clauses_present": true,
+      "processing_seconds": 0.002,
+      "issues": []
+    }
+  ]
+}

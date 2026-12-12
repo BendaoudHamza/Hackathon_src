@@ -1,0 +1,22 @@
+{
+  "claim_id": "CLM-DEMO-001",
+  "domain": "auto",
+  "declared_at": "2026-11-18T09:30:00Z",
+  "incident": {
+    "date": "2026-11-17",
+    "location": "Parking public - zone A",
+    "description": "Choc lateral gauche lors d'une manoeuvre de stationnement.",
+    "estimated_amount_eur": 1850
+  },
+  "policy": {
+    "policy_id": "POL-SYN-001",
+    "coverage": "dommages collision",
+    "deductible_eur": 300
+  },
+  "attachments": [
+    { "type": "image", "path": "damage-left-side.svg" },
+    { "type": "image", "path": "damage-front-bumper.svg" },
+    { "type": "image", "path": "damage-rear-view.svg" },
+    { "type": "pdf", "path": "repair-estimate.txt" }
+  ]
+}

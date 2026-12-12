@@ -1,0 +1,27 @@
+{
+    "image": "front_damage.jpg",
+    "model": "yolov11n-car-damage",
+    "number_of_detections": 2,
+    "detections": [
+        {
+            "damage_type": "bonnet-dent",
+            "confidence": 0.6603699326515198,
+            "bounding_box": [
+                363.9703674316406,
+                590.2415161132812,
+                2194.2197265625,
+                1344.692626953125
+            ]
+        },
+        {
+            "damage_type": "rear-bumper-dent",
+            "confidence": 0.3557157814502716,
+            "bounding_box": [
+                1861.326904296875,
+                1939.3778076171875,
+                2839.59326171875,
+                2696.102294921875
+            ]
+        }
+    ]
+}

@@ -1,0 +1,112 @@
+{
+  "claim_id": "CLM-TEST-MECHANICAL",
+  "coverage": "not_covered",
+  "route": "human_review",
+  "fraud_risk": "unknown",
+  "fraud_score": null,
+  "comparisons": [
+    {
+      "label": "Accident date agreement",
+      "raw_left": "2026-11-28",
+      "raw_right": "2026-11-28",
+      "declaration": "2026-11-28",
+      "finding": "2026-11-28",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-incident-date",
+        "ev-reported-accident-date-c33def72-7759-4f98-afe8-5f3b4df59e2a-1"
+      ]
+    },
+    {
+      "label": "Repair amount agreement",
+      "raw_left": {
+        "amount": 3100,
+        "currency": "EUR"
+      },
+      "raw_right": {
+        "amount": 3100.0,
+        "currency": "EUR"
+      },
+      "declaration": "{'amount': 3100, 'currency': 'EUR'}",
+      "finding": "{'amount': 3100.0, 'currency': 'EUR'}",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-declared-amount",
+        "ev-repair-estimate-total-24581245-0e72-42d5-9a94-72d00f60006e-1"
+      ]
+    },
+    {
+      "label": "Reported amount agreement",
+      "raw_left": {
+        "amount": 3100,
+        "currency": "EUR"
+      },
+      "raw_right": {
+        "amount": 3100.0,
+        "currency": "EUR"
+      },
+      "declaration": "{'amount': 3100, 'currency': 'EUR'}",
+      "finding": "{'amount': 3100.0, 'currency': 'EUR'}",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-declared-amount",
+        "ev-reported-claim-amount-c33def72-7759-4f98-afe8-5f3b4df59e2a-3"
+      ]
+    },
+    {
+      "label": "Policy identifier agreement",
+      "raw_left": "POL-SYN-AUTO-004",
+      "raw_right": "POL-SYN-AUTO-004",
+      "declaration": "POL-SYN-AUTO-004",
+      "finding": "POL-SYN-AUTO-004",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-declared-policy-id",
+        "ev-reported-policy-id-c33def72-7759-4f98-afe8-5f3b4df59e2a-4"
+      ]
+    },
+    {
+      "label": "Policy identifier agreement",
+      "raw_left": "POL-SYN-AUTO-004",
+      "raw_right": "POL-SYN-AUTO-004",
+      "declaration": "POL-SYN-AUTO-004",
+      "finding": "POL-SYN-AUTO-004",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-declared-policy-id",
+        "ev-catalog-policy-id"
+      ]
+    },
+    {
+      "label": "Repair estimate chronology",
+      "raw_left": "2026-11-28",
+      "raw_right": "2026-11-29",
+      "declaration": "2026-11-28",
+      "finding": "2026-11-29",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-incident-date",
+        "ev-repair-estimate-date-24581245-0e72-42d5-9a94-72d00f60006e-4"
+      ]
+    },
+    {
+      "label": "Policy validity",
+      "raw_left": "2026-11-28",
+      "raw_right": "2026-01-01 to 2026-12-31",
+      "declaration": "2026-11-28",
+      "finding": "2026-01-01 to 2026-12-31",
+      "status": "consistent",
+      "evidence_ids": [
+        "ev-claim-incident-date",
+        "ev-catalog-effective-from",
+        "ev-catalog-effective-to"
+      ]
+    }
+  ],
+  "explanations": [
+    "Declared mechanical failure is excluded under C-02, subject to verification that no insured collision occurred.",
+    "Incomplete evidence requires further review under C-03.",
+    "Fraud risk is a rule-based triage index, not a probability.",
+    "Fraud assessment is incomplete; additional evidence is needed."
+  ]
+}
